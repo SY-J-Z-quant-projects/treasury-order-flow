@@ -1,0 +1,22 @@
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.log
+tmp/
+
+# Local market-data inputs and event-level diagnostic exports.
+data/databento/
+data/*.parquet
+data/*.csv.gz
+data/residual_checks/
+data/supplementary_validation_runs/
+data/direction_results/
+zn_follow_up_export/

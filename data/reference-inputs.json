@@ -1,0 +1,35 @@
+{
+  "dataset": "GLBX.MDP3",
+  "schema": "tbbo",
+  "symbol": "ZN.v.0",
+  "split": "validation",
+  "start_inclusive": "2026-05-01",
+  "end_exclusive": "2026-09-01",
+  "note": "Reference file integrity only. Raw data is not distributed in this repository. Fresh downloads or re-encoded files may have different hashes. The full study additionally requires six fit months and two test months.",
+  "files": [
+    {
+      "path": "data/databento/ZN_tbbo/20260501_20260601.parquet",
+      "bytes": 54022001,
+      "rows": 1725918,
+      "sha256": "8df4e4f255d0ae8c33ab4e5112ccfbc46a75c328411b64deda3f17e694ff654d"
+    },
+    {
+      "path": "data/databento/ZN_tbbo/20260601_20260701.parquet",
+      "bytes": 66044948,
+      "rows": 2120532,
+      "sha256": "cda82afcc2fbbdeca68908722ab82277127557d942d82172f4cf890477c90669"
+    },
+    {
+      "path": "data/databento/ZN_tbbo/20260701_20260801.parquet",
+      "bytes": 63970502,
+      "rows": 2049003,
+      "sha256": "d34715b51fdef209aa89b66eb8b503e456e6830318e07f8211a3430aa1592e2c"
+    },
+    {
+      "path": "data/databento/ZN_tbbo/20260801_20260901.parquet",
+      "bytes": 54956927,
+      "rows": 1742430,
+      "sha256": "49da1f7ee509dae4cb6fc9de2291cad1ad8eda1fb629db8990c0d20bff9060d2"
+    }
+  ]
+}
